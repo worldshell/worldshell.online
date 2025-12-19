@@ -1,0 +1,23 @@
+# Log files
+*.log
+server.log
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project specific
+# If you want to keep the conf as a template, uncomment the next line and rename your local file
+# worldshell.conf
+
