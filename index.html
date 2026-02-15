@@ -441,7 +441,8 @@
     </div>
 
     <footer>
-        WORLDSHELL INITIATIVE // TERMINAL_ID: 0x88A // LAYER 0
+        WORLDSHELL INITIATIVE // TERMINAL_ID: 0x88A // LAYER 0<br>
+        粤ICP备2025509028号
     </footer>
 
     <script>
@@ -691,7 +692,7 @@
         // Button Click Handler
         document.getElementById('init-button').addEventListener('click', () => {
             if (!isExpanded) {
-                revealLogin();
+                window.location.href = 'under-construction.html';
             }
         });
 
@@ -741,6 +742,12 @@
             // 验证输入
             if (!username || !password) {
                 console.log('Validation failed: empty fields');
+                // 如果用户名和密码都为空，跳转到施工页面
+                if (!username && !password) {
+                    window.location.href = 'under-construction.html';
+                    return;
+                }
+                // 如果只缺少其中一个，显示错误消息
                 errorMsg.innerHTML = '> ERROR: AUTHENTICATION FAILED<br>' +
                     '> Please enter both username and password<br>' +
                     '> Access to Layer 0 denied';
